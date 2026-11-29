@@ -81,6 +81,16 @@ A bold poster-design series — strong type, clean layouts and colour that grabs
 - **Tools:** Photoshop, CorelDRAW
 - **See it:** in my portfolio (link in the Find me section below)
 
+## 📌 Featured project — Ayni Puzzles Coffee
+
+**Ayni Puzzles Coffee — Website audit & redesign case study** (case study)
+
+A real website audit for a café & wooden-puzzle shop in Miraflores, Lima — its site showed only the puzzle store and nothing about the café, with placeholder text, a broken search and no way to order or find the shop. The case study maps the fixes: a homepage that shows both sides of the business, menus, hours and both addresses.
+
+- **What:** Website audit & redesign case study — homepage, shop and café pages
+- **Tools:** Figma, Photoshop
+- **See it:** [case study carousel on Instagram](https://www.instagram.com/p/DgSWbkXiZUw/)
+
 ## 🎯 Currently
 
 - **Open to freelance work** — logos, branding, websites & UI/UX for small businesses
