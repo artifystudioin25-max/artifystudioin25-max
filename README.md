@@ -91,6 +91,16 @@ A real website audit for a café & wooden-puzzle shop in Miraflores, Lima — it
 - **Tools:** Figma, Photoshop
 - **See it:** [case study carousel on Instagram](https://www.instagram.com/p/DgSWbkXiZUw/)
 
+## 📌 Featured project — Kuo Wha
+
+**Kuo Wha — Website audit & redesign case study** (case study)
+
+A real website audit for a 60-year-old chifa restaurant in Miraflores, Lima — a buffet of 40+ dishes with a garden and koi pond, live music and Friday dancing, but no working website at all. The case study maps the fixes: a homepage that shows the buffet, the garden and the story, menus, prices, hours and reservations.
+
+- **What:** Website audit & redesign case study — homepage, menu and reservations pages
+- **Tools:** Figma, Photoshop
+- **See it:** case study available on request — DM me on Instagram
+
 ## 🎯 Currently
 
 - **Open to freelance work** — logos, branding, websites & UI/UX for small businesses
