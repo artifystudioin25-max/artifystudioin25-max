@@ -142,3 +142,5 @@ A real website audit for a 60-year-old chifa restaurant in Miraflores, Lima — 
 
 ![Sahil's GitHub stats](https://github-readme-stats.vercel.app/api?username=artifystudioin25-max&show_icons=true&theme=default)
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=artifystudioin25-max)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=artifystudioin25-max&layout=compact)
