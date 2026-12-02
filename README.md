@@ -100,6 +100,11 @@ A real website audit for a 60-year-old chifa restaurant in Miraflores, Lima — 
 - **What:** Website audit & redesign case study — homepage, menu and reservations pages
 - **Tools:** Figma, Photoshop
 - **See it:** case study available on request — DM me on Instagram
+## 📌 Featured project — Bloom Cafe and Cakery
+- Website audit & redesign case study — a 100% vegetarian, egg-free café & cakery in Delhi (Khan Market and Aurobindo Market).
+- What I found: the site shows the menu and hampers but no prices, and "Order Now" sends visitors to Zomato and Swiggy instead of ordering direct.
+- What the case study maps: prices on their own site, direct ordering, and both outlets with hours.
+- Case study available on request — DM me on Instagram.
 
 ## 🎯 Currently
 
