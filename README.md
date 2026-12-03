@@ -105,6 +105,14 @@ A real website audit for a 60-year-old chifa restaurant in Miraflores, Lima — 
 - What I found: the site shows the menu and hampers but no prices, and "Order Now" sends visitors to Zomato and Swiggy instead of ordering direct.
 - What the case study maps: prices on their own site, direct ordering, and both outlets with hours.
 - Case study available on request — DM me on Instagram.
+## 📌 Featured project — Queen Elena
+
+**Queen Elena — AI short film** (personal project)
+
+A Christmas short film made with AI — Elena and Daniel's story, with Margaret joining in Part 2. Part 1 is live now.
+
+- **What:** AI short film — story, characters and visuals
+- **Watch:** [Queen Elena on YouTube](https://www.youtube.com/@QueenElena-t1q) · [@queenelena.official on Instagram](https://www.instagram.com/queenelena.official)
 
 ## 🎯 Currently
 
