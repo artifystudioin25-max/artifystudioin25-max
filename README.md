@@ -114,6 +114,11 @@ A Christmas short film made with AI — Elena and Daniel's story, with Margaret 
 - **What:** AI short film — story, characters and visuals
 - **Watch:** [Queen Elena on YouTube](https://www.youtube.com/@QueenElena-t1q) · [@queenelena.official on Instagram](https://www.instagram.com/queenelena.official)
 
+## 📌 Featured project — Kennington Lane Cafe
+- Website audit & redesign case study — a family-run British cafe in Vauxhall, London.
+- What I found: no menu or prices on their site, a wrong phone number listed, and 13,000+ reviews (4.9★) nowhere on the site.
+- What the case study maps: a priced menu, correct contact details, and reviews on the homepage.
+- Case study available on request — DM me on Instagram.
 ## 🎯 Currently
 
 - **Open to freelance work** — logos, branding, websites & UI/UX for small businesses
