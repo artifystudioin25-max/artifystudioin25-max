@@ -119,6 +119,11 @@ A Christmas short film made with AI — Elena and Daniel's story, with Margaret 
 - What I found: no menu or prices on their site, a wrong phone number listed, and 13,000+ reviews (4.9★) nowhere on the site.
 - What the case study maps: a priced menu, correct contact details, and reviews on the homepage.
 - Case study available on request — DM me on Instagram.
+## 📌 Featured project — Kshana Coffee
+- Website audit & redesign case study — a lakeside cafe in Madhapur, Hyderabad, opposite Durgam Cheruvu lake.
+- What I found: no website at all — its Instagram bio links only to Google Maps — despite 4.4 stars from 146 reviews and a soft launch in July 2026.
+- What the case study maps: a homepage that shows the lakeside setting, the coffee, matcha and brunch menu with prices, hours (9 AM – midnight) and a way to find the cafe.
+- Case study available on request — DM me on Instagram.
 ## 🎯 Currently
 
 - **Open to freelance work** — logos, branding, websites & UI/UX for small businesses
