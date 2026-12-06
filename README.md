@@ -124,6 +124,13 @@ A Christmas short film made with AI — Elena and Daniel's story, with Margaret 
 - What I found: no website at all — its Instagram bio links only to Google Maps — despite 4.4 stars from 146 reviews and a soft launch in July 2026.
 - What the case study maps: a homepage that shows the lakeside setting, the coffee, matcha and brunch menu with prices, hours (9 AM – midnight) and a way to find the cafe.
 - Case study available on request — DM me on Instagram.
+
+## 📌 Featured project — BuCo.
+- Website audit & redesign case study — an artisanal bakehouse + cafe in Bengaluru (new flagship in HAL 2nd Stage; founded 2017 in Mangalore).
+- What I found: no own website — Instagram links only to Google Maps and a menu, and their domain is parked — despite 4.7 stars from 118 reviews.
+- What the case study maps: a homepage showing the bakehouse story and cafe, menu with prices, hours and address, and WhatsApp ordering.
+- Case study available on request — DM me on Instagram.
+
 ## 🎯 Currently
 
 - **Open to freelance work** — logos, branding, websites & UI/UX for small businesses
