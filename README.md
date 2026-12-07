@@ -130,7 +130,11 @@ A Christmas short film made with AI — Elena and Daniel's story, with Margaret 
 - What I found: no own website — Instagram links only to Google Maps and a menu, and their domain is parked — despite 4.7 stars from 118 reviews.
 - What the case study maps: a homepage showing the bakehouse story and cafe, menu with prices, hours and address, and WhatsApp ordering.
 - Case study available on request — DM me on Instagram.
-
+## 📌 Featured project — All About That Bake
+- Website audit & redesign case study — custom and wedding cake business, Bengaluru
+- Rated 4.9★ — but no website, so new customers can't see cakes, flavours or prices
+- Case study maps a homepage showing custom & wedding cakes, a gallery, flavours and prices, and easy WhatsApp ordering
+- Case study available on request — DM [@artify_studio.in](https://www.instagram.com/artify_studio.in)
 ## 🎯 Currently
 
 - **Open to freelance work** — logos, branding, websites & UI/UX for small businesses
