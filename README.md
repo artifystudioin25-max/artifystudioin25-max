@@ -4,6 +4,8 @@
 
 I help small businesses look big — logos, branding, websites and UI that are clean, honest and built to sell.
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F36B6B&width=435&lines=Logos+that+look+big.;Branding+that+feels+real.;Websites+built+to+sell.)](https://git.io/typing-svg)
+
 ## 🎨 What I do
 
 - **Logo Design** — modern, minimal marks
