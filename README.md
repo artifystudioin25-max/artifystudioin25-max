@@ -144,6 +144,14 @@ A Christmas short film made with AI — Elena and Daniel's story, with Margaret 
 - Rated 5.0★ from 592 Google reviews with 29,522 Instagram followers — but no website, so orders only come through Instagram DMs and WhatsApp
 - Case study maps a homepage showing the eggless designer cakes, a menu with flavours and prices, and easy WhatsApp ordering
 - Case study available on request — DM [@artify_studio.in](https://www.instagram.com/artify_studio.in)
+
+## 📌 Featured project — A Treat of France
+
+- Website audit & redesign case study — a French bakery in Melbourne, known for its baguettes and almond croissants.
+- Rated 4.5★ — but no website, so new customers can't see the menu or prices or order ahead
+- Case study maps a homepage showing the bakery, a menu with prices, and easy ordering
+- Case study available on request — DM [@artify_studio.in](https://www.instagram.com/artify_studio.in)
+
 ## 🎯 Currently
 
 - **Open to freelance work** — logos, branding, websites & UI/UX for small businesses
