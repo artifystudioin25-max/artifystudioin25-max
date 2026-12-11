@@ -152,6 +152,12 @@ A Christmas short film made with AI — Elena and Daniel's story, with Margaret 
 - Case study maps a homepage showing the bakery, a menu with prices, and easy ordering
 - Case study available on request — DM [@artify_studio.in](https://www.instagram.com/artify_studio.in)
 
+## 📌 Featured project — Willow Cafe and Patisserie
+- Website audit & redesign case study — an independent cafe and patisserie in Aberdeen, Scotland (15 Chapel Street, corner of Thistle Street), opening 14 Dec 2026 after a soft launch on 13 Dec.
+- Rated highly by early visitors — but no website, so customers can't see the menu or opening hours or find the cafe online
+- Case study maps a homepage showing the cafe and patisserie, a menu with prices and opening hours, and an easy way to find the cafe
+- Case study available on request — DM [@artify_studio.in](https://www.instagram.com/artify_studio.in)
+
 ## 🎯 Currently
 
 - **Open to freelance work** — logos, branding, websites & UI/UX for small businesses
