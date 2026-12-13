@@ -169,6 +169,16 @@ A Christmas short film made with AI — Elena and Daniel's story, with Margaret 
 2. **Explore** — Sketches and directions, so we pick a direction before the detail work.
 3. **Design** — Clean, usable design in Figma, Photoshop or CorelDRAW.
 4. **Refine & deliver** — Revisions until it feels right, then final files ready to use.
+
+## 🧭 What I look for in a website audit
+
+When I audit a small business website, I check the things customers actually need:
+
+- **Menu & prices visible** — no guessing, no digging through old posts
+- **Hours & contact easy to find** — one tap to call, message or get directions
+- **Direct ordering or booking** — not only through third-party apps
+- **Reviews on show** — your best ratings belong on your own homepage
+  
 ## 🤝 Work with me
 
 Have a project in mind — a logo, a brand refresh, a website or an app screen? Tell me about it.
