@@ -179,6 +179,13 @@ When I audit a small business website, I check the things customers actually nee
 - **Direct ordering or booking** — not only through third-party apps
 - **Reviews on show** — your best ratings belong on your own homepage
   
+## ✏️ Design principles I follow
+
+- Say clearly what you sell — one specific benefit, right at the top
+- One main button, so visitors always know the next step
+- Show the real product, not stock photos
+- Put proof — reviews and real work — close to the button
+
 ## 🤝 Work with me
 
 Have a project in mind — a logo, a brand refresh, a website or an app screen? Tell me about it.
