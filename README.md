@@ -186,6 +186,11 @@ When I audit a small business website, I check the things customers actually nee
 - Show the real product, not stock photos
 - Put proof — reviews and real work — close to the button
 
+## 🧰 Also at Artify Studio
+
+- **WhatsApp bots** — simple chat flows for enquiries, bookings and orders
+- **Spreadsheet help** — clean data sheets that are easy to read and update
+
 ## 🤝 Work with me
 
 Have a project in mind — a logo, a brand refresh, a website or an app screen? Tell me about it.
