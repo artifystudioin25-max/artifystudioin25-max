@@ -211,6 +211,15 @@ Have a project in mind — a logo, a brand refresh, a website or an app screen? 
 - **Vector tracing** — turning any image or logo into clean vector art
 - **My tools** — Photoshop, CorelDRAW & Figma
 
+## ✅ Logo checklist I use
+
+Before I call a logo finished, I check:
+
+- **Readable small** — still clear at favicon and visiting-card size
+- **Works in one colour** — strong in plain black and plain white, not only in colour
+- **Scales cleanly** — vector artwork, sharp from a phone screen to a shopfront sign
+- **Fits the business** — the mark matches what the business actually does and who it serves
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://muse.ai/s/artify-studio-portfolio-2-xgxh6sxoyxzkxuxyc/sdMve6aYZ49_T679yrB-5aIzp1GNyE8i6dwTqLtnevU
