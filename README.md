@@ -191,6 +191,12 @@ When I audit a small business website, I check the things customers actually nee
 - **WhatsApp bots** — simple chat flows for enquiries, bookings and orders
 - **Spreadsheet help** — clean data sheets that are easy to read and update
 
+## 🖼️ Monthly posters for small businesses
+
+- **8 posters a month** — offers, new items, festivals and announcements for Instagram and WhatsApp
+- **Made for your business** — your colours, your photos and your words, not a copied template
+- **Ready to post** — sized for social media, so you just upload and share
+
 ## 🤝 Work with me
 
 Have a project in mind — a logo, a brand refresh, a website or an app screen? Tell me about it.
