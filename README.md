@@ -226,6 +226,15 @@ Before I call a logo finished, I check:
 - **Scales cleanly** — vector artwork, sharp from a phone screen to a shopfront sign
 - **Fits the business** — the mark matches what the business actually does and who it serves
 
+## 📱 Phone-first, always
+
+Most customers find a small business on their phone — from Instagram, Google Maps or WhatsApp. So I design for that first small screen:
+
+- **Menu, prices & hours up front** — visible without zooming or digging
+- **Big, tappable buttons** — easy to tap with one thumb
+- **One tap to act** — call, WhatsApp or get directions straight from the page
+- **Fast & readable** — clean type and light pages that load quickly on mobile data
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://muse.ai/s/artify-studio-portfolio-2-xgxh6sxoyxzkxuxyc/sdMve6aYZ49_T679yrB-5aIzp1GNyE8i6dwTqLtnevU
