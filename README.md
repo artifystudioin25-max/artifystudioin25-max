@@ -237,7 +237,7 @@ Most customers find a small business on their phone — from Instagram, Google M
 
 ## 🔗 Find me
 
-- 🎨 Portfolio: https://muse.ai/s/artify-studio-portfolio-2-xgxh6sxoyxzkxuxyc/sdMve6aYZ49_T679yrB-5aIzp1GNyE8i6dwTqLtnevU
+- 🎨 Portfolio: https://artifystudioin25-max.github.io/artify-studio-portfolio/
 - 💼 LinkedIn: https://www.linkedin.com/in/sahil-bawane-b6b190446/
 - 📸 Instagram: [@artify_studio.in](https://www.instagram.com/artify_studio.in)
 
