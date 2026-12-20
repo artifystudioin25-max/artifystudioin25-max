@@ -235,6 +235,17 @@ Most customers find a small business on their phone — from Instagram, Google M
 - **One tap to act** — call, WhatsApp or get directions straight from the page
 - **Fast & readable** — clean type and light pages that load quickly on mobile data
 
+## 📋 What to share when you message me
+
+To help me reply with useful next steps, share:
+
+- **Your business** — what you sell and where you are
+- **What you need** — a logo, branding, a website, posters, or app screens
+- **Any links you have** — Instagram, Google Maps, or your current website
+- **What is not working** — for example, no menu online, no prices, or hard to order
+
+No long brief needed — a few lines and a link are enough to start.
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://artifystudioin25-max.github.io/artify-studio-portfolio/
