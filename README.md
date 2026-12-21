@@ -246,6 +246,16 @@ To help me reply with useful next steps, share:
 
 No long brief needed — a few lines and a link are enough to start.
 
+## 🌍 Who I help most
+
+Small businesses that are great at what they do, but hard to find or hard to order from online:
+
+- **Cafes & bakeries** — a menu with prices, hours and easy ordering, instead of only Instagram posts
+- **Clinics & local services** — services, timings and one-tap WhatsApp contact, so patients can reach you fast
+- **Small shops & studios** — a clean logo, branding and a simple website that makes you look established
+
+If customers keep asking the same questions — prices, hours, location — that is usually the first thing I fix.
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://artifystudioin25-max.github.io/artify-studio-portfolio/
