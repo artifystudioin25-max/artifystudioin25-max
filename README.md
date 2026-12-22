@@ -256,6 +256,17 @@ Small businesses that are great at what they do, but hard to find or hard to ord
 
 If customers keep asking the same questions — prices, hours, location — that is usually the first thing I fix.
 
+## 🧾 Branding basics every small business needs
+
+A good-looking business is not one logo — it is the same look everywhere a customer meets you:
+
+- **One clear logo** — readable on a signboard, a visiting card and a phone screen
+- **Fixed colours & type** — the same two or three colours and fonts on every post, menu and packet
+- **Matching profiles** — Instagram, Google Maps and WhatsApp showing the same name, logo and timings
+- **A price list customers can find** — menu or services with prices, not hidden in old posts
+
+When these four match, a small business starts to look established — and easier to trust and order from.
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://artifystudioin25-max.github.io/artify-studio-portfolio/
