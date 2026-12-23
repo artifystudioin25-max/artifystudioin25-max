@@ -267,6 +267,17 @@ A good-looking business is not one logo — it is the same look everywhere a cus
 
 When these four match, a small business starts to look established — and easier to trust and order from.
 
+## 🎄 Holiday-ready checklist for small businesses
+
+Before a busy festive week, I check the small things customers look for first:
+
+- **Holiday hours updated** — Christmas and New Year timings on Google, Instagram and your website, all matching
+- **One clear festive post pinned** — your offer, menu or booking note where visitors see it first
+- **Contact buttons tested** — one tap to call, WhatsApp or get directions, with no old number left behind
+- **Menu & prices easy to find** — no digging through old posts to decide
+
+Ten minutes of this saves a lot of "are you open today?" messages.
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://artifystudioin25-max.github.io/artify-studio-portfolio/
