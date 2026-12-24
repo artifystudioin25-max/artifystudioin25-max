@@ -278,6 +278,13 @@ Before a busy festive week, I check the small things customers look for first:
 
 Ten minutes of this saves a lot of "are you open today?" messages.
 
+## 📸 What a good Instagram profile needs
+- A clear logo or photo people recognise in a small circle
+- One line that says what you sell and which city you are in
+- A link to your menu, prices or booking — not just a map pin
+- Highlights for your best work, offers and customer reviews
+- One pinned post that shows your best product first
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://artifystudioin25-max.github.io/artify-studio-portfolio/
