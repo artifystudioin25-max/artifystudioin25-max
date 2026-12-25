@@ -285,6 +285,17 @@ Ten minutes of this saves a lot of "are you open today?" messages.
 - Highlights for your best work, offers and customer reviews
 - One pinned post that shows your best product first
 
+## 🗓️ A simple January refresh for your business
+
+A new year is a good time to make your business look current again — small fixes, no full rebrand needed:
+
+- **Fresh cover / profile photo** — your best product or shop, not last season's poster
+- **Updated menu or service list** — new items and prices where customers can find them
+- **One January post pinned** — what's new, what's open, and how to order or book
+- **Same look everywhere** — Instagram, Google Maps and WhatsApp showing matching name, logo and hours
+
+Small, matching updates make a business feel active — and easier to trust.
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://artifystudioin25-max.github.io/artify-studio-portfolio/
