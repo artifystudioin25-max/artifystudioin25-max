@@ -296,6 +296,17 @@ A new year is a good time to make your business look current again — small fix
 
 Small, matching updates make a business feel active — and easier to trust.
 
+## 📦 What you get when we work together
+
+Clear files you can actually use — not just a picture of the design:
+
+- **Logo files** — clean vector artwork plus ready-to-use PNGs, in colour and in plain black and white
+- **Brand basics** — your colours and fonts written down, so every post, menu and packet matches
+- **Website ready for phones** — menu, prices, hours and one-tap contact, checked on a small screen first
+- **Posters ready to post** — sized for Instagram and WhatsApp, so you just upload and share
+
+Everything is made for your business — your name, your colours, your real photos and words.
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://artifystudioin25-max.github.io/artify-studio-portfolio/
