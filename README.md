@@ -307,6 +307,14 @@ Clear files you can actually use — not just a picture of the design:
 
 Everything is made for your business — your name, your colours, your real photos and words.
 
+## 🗺️ Your Google profile checklist
+Most customers find a local business on Google Maps first — so I check these before anything else:
+- Correct name, address, and opening hours
+- Real photos of your shop, food, or work — updated often
+- A working phone / WhatsApp number people can tap
+- Menu, prices, or services linked where Google allows it
+- Recent reviews answered — good and bad, politely
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://artifystudioin25-max.github.io/artify-studio-portfolio/
