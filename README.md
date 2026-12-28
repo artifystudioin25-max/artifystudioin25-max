@@ -315,6 +315,14 @@ Most customers find a local business on Google Maps first — so I check these b
 - Menu, prices, or services linked where Google allows it
 - Recent reviews answered — good and bad, politely
 
+## 🦷 What patients look for on a clinic website
+
+- Treatments in plain words — what you treat, and who it is for
+- Doctor's name and photo, so patients know who they will meet
+- Real clinic photos, not stock images
+- One tap to call or message on WhatsApp for an appointment
+- Address, timings and directions that are easy to find
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://artifystudioin25-max.github.io/artify-studio-portfolio/
