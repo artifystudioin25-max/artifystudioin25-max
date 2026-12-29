@@ -323,6 +323,14 @@ Most customers find a local business on Google Maps first — so I check these b
 - One tap to call or message on WhatsApp for an appointment
 - Address, timings and directions that are easy to find
 
+## 💇 What clients look for on a salon website
+
+- Services listed in plain words, with prices where possible
+- Real photos of the salon, the team, and recent work
+- One-tap booking or WhatsApp appointment, no long forms
+- Current offers and packages easy to spot
+- Address, timings, and directions that open in one tap
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://artifystudioin25-max.github.io/artify-studio-portfolio/
