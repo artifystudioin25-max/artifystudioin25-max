@@ -331,6 +331,14 @@ Most customers find a local business on Google Maps first — so I check these b
 - Current offers and packages easy to spot
 - Address, timings, and directions that open in one tap
 
+## ☕ What guests look for on a cafe website
+
+- The menu with prices, easy to read on a phone
+- Real photos of the food, coffee and space — not stock images
+- Hours, address and directions in one tap
+- A simple way to order ahead or book a table on WhatsApp
+- Reviews and today's offers where guests can actually see them
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://artifystudioin25-max.github.io/artify-studio-portfolio/
