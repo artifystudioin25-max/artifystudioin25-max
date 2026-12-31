@@ -339,6 +339,14 @@ Most customers find a local business on Google Maps first — so I check these b
 - A simple way to order ahead or book a table on WhatsApp
 - Reviews and today's offers where guests can actually see them
 
+## 🧁 What customers look for on a bakery website
+
+- Cakes and bakes with flavours, sizes and prices — easy to choose without messaging first
+- Real photos of your own cakes, not stock images
+- Eggless and custom options stated clearly, so customers don't have to ask
+- WhatsApp ordering with how much notice you need for a custom cake
+- Hours, address and pickup or delivery details in one tap
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://artifystudioin25-max.github.io/artify-studio-portfolio/
