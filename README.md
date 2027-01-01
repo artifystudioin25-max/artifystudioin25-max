@@ -347,6 +347,14 @@ Most customers find a local business on Google Maps first — so I check these b
 - WhatsApp ordering with how much notice you need for a custom cake
 - Hours, address and pickup or delivery details in one tap
 
+## 💍 What brides look for on a makeup artist's page
+
+- Real bridal looks up close, not only filtered selfies
+- Packages in plain words: what is included, for bride and family
+- Trial makeup option, and how to book the date
+- City and travel details, so brides know you can reach their venue
+- One-tap WhatsApp to check if their wedding date is free
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://artifystudioin25-max.github.io/artify-studio-portfolio/
