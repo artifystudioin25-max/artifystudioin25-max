@@ -355,6 +355,14 @@ Most customers find a local business on Google Maps first — so I check these b
 - City and travel details, so brides know you can reach their venue
 - One-tap WhatsApp to check if their wedding date is free
 
+## 🏡 What guests look for on a villa stay page
+
+- Real photos of the pool, rooms and view — not stock pictures
+- How many guests it sleeps, with beds and bathrooms clear
+- Check-in and check-out times, easy to spot
+- Amenities in plain words — pool, kitchen, parking, Wi-Fi
+- Location with directions, and one-tap WhatsApp to check your dates
+
 ## 🔗 Find me
 
 - 🎨 Portfolio: https://artifystudioin25-max.github.io/artify-studio-portfolio/
